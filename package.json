@@ -10,7 +10,9 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "electron:start": "npm run build && electron .",
-    "build:exe": "npm run build && electron-builder --win portable"
+    "build:exe": "npm run build && electron-builder --win portable",
+    "build:setup": "npm run build && electron-builder --win nsis",
+    "build:all": "npm run build && electron-builder --win nsis portable"
   },
   "build": {
     "appId": "com.yogruce.gta6leonidamap",
@@ -28,12 +30,27 @@
     "win": {
       "target": [
         {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
           "target": "portable",
           "arch": ["x64"]
         }
       ],
-      "icon": "build/icon.ico",
-      "artifactName": "GTA6-Leonida-Map.exe"
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "GTA VI Leonida Map",
+      "runAfterFinish": true,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "artifactName": "GTA6-Leonida-Map-Setup.exe"
     },
     "portable": {
       "artifactName": "GTA6-Leonida-Map.exe"
