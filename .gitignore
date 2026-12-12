@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Build outputs (published via GitHub Releases)
+dist/
+release/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

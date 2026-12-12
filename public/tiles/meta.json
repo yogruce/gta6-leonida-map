@@ -1,0 +1,42 @@
+{
+  "fullWidth": 11738,
+  "fullHeight": 16384,
+  "tileSize": 512,
+  "levels": [
+    {
+      "z": 0,
+      "width": 734,
+      "height": 1024,
+      "cols": 2,
+      "rows": 2
+    },
+    {
+      "z": 1,
+      "width": 1467,
+      "height": 2048,
+      "cols": 3,
+      "rows": 4
+    },
+    {
+      "z": 2,
+      "width": 2934,
+      "height": 4096,
+      "cols": 6,
+      "rows": 8
+    },
+    {
+      "z": 3,
+      "width": 5869,
+      "height": 8192,
+      "cols": 12,
+      "rows": 16
+    },
+    {
+      "z": 4,
+      "width": 11738,
+      "height": 16384,
+      "cols": 23,
+      "rows": 32
+    }
+  ]
+}
